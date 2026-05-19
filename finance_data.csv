@@ -1,0 +1,39 @@
+date,amount,category,description
+01-01-2023,5000.00,Income,Freelance work
+05-01-2023,250.50,Expense,Groceries
+12-01-2023,1200.00,Income,Part time job
+18-01-2023,450.75,Expense,Electricity bill
+25-01-2023,8000.00,Income,Salary
+30-01-2023,1500.00,Expense,Rent
+03-02-2023,320.00,Expense,Internet recharge
+10-02-2023,600.00,Expense,Restaurant
+14-02-2023,9500.00,Income,Salary
+20-02-2023,700.00,Expense,Shopping
+28-02-2023,400.00,Expense,Petrol
+05-03-2023,1000.00,Income,Tuition
+12-03-2023,145.54,Income,Salary
+18-03-2023,220.00,Expense,Snacks
+25-03-2023,3000.00,Income,Bonus
+30-03-2023,850.00,Expense,Medical
+04-04-2023,500.00,Expense,Movie
+11-04-2023,7000.00,Income,Freelancing
+17-04-2023,1800.00,Expense,New shoes
+25-04-2023,12000.00,Income,Salary
+02-05-2023,200.00,Income,Something
+09-05-2023,650.00,Expense,Books
+16-05-2023,4500.00,Income,Project payment
+24-05-2023,2500.00,Expense,Gifts
+01-06-2023,10000.00,Income,Salary
+08-06-2023,950.00,Expense,Phone bill
+15-06-2023,300.00,Expense,Coffee
+21-06-2023,2000.00,Income,Online work
+28-06-2023,1100.00,Expense,Clothes
+05-07-2023,7500.00,Income,Salary
+12-07-2023,600.00,Expense,Travel
+20-07-2023,250.00,Expense,Snacks
+27-07-2023,5000.00,Income,Scholarship
+03-08-2023,1200.00,Expense,Gym membership
+10-08-2023,300.00,Expense,Taxi
+18-08-2023,9000.00,Income,Salary
+25-08-2023,450.00,Expense,Dinner
+30-08-2023,1500.00,Expense,Headphones
